@@ -4,7 +4,7 @@ Official BugHerd MCP server. Sign in with OAuth to create and manage visual feed
 
 ## Overview
 
-This plugin connects Cursor to BugHerd through its hosted MCP server, and includes BugHerd's agent skills, which teach Cursor how to create, read, triage, fix and report on BugHerd feedback.
+This plugin connects Cursor to BugHerd through its hosted MCP server, and includes BugHerd's agent skills, which teach Cursor how to create, read, triage, fix and report on BugHerd feedback, and how to connect GitHub Copilot and Claude.
 
 ## Skills
 
@@ -16,6 +16,8 @@ This plugin connects Cursor to BugHerd through its hosted MCP server, and includ
 | `bugherd-triage-tasks` | Review and organise feedback: statuses, assignees, tags, and flagging what needs a person |
 | `bugherd-fix-tasks` | Take a task through to a code fix, with you approving each step |
 | `bugherd-reporting` | Summarise activity for standups and client meetings |
+| `bugherd-setup-copilot` | Connect GitHub Copilot as a developer agent |
+| `bugherd-setup-claude` | Connect Claude as a developer agent |
 
 The skills are copied from [macropodhq/bugherd-mcp](https://github.com/macropodhq/bugherd-mcp/tree/main/skills).
 
